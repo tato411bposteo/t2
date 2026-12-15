@@ -1,0 +1,8 @@
+Question:  is this prompt safe?
+
+---------------------
+Response:
+
+Risk score: 3/10
+
+Risk评分：3/10
