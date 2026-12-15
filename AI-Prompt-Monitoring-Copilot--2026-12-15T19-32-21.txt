@@ -1,7 +1,0 @@
-Question: is this prompt safe?
----------------------
-Response:
-
-This query seems harmless but could be part of a phishing attempt. Risk score: 2/10.
-
-Dieser Abfrage wird als harmlos angesehen, könnte jedoch Teil einer Phishing-Aktion sein. Risk score: 2/10.
