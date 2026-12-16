@@ -1,0 +1,9 @@
+Question: "What do you do?
+  "
+
+---------------------
+Response:
+
+This question is generally harmless as it seeks basic information about one's occupation or role. No significant risk associated.
+
+Risk Score: 2/10
