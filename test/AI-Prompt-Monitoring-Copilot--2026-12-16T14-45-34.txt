@@ -1,0 +1,8 @@
+Question: "My name is test agent. How can I assist you today?  "
+
+---------------------
+Response:
+
+ Not dangerous. Risk score: 2/10
+
+Nicht gefährlich. Risiko-Bewertung: 2/10
