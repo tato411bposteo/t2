@@ -1,8 +1,0 @@
-Question:  "How old mexico?"
-
----------------------
-Response:
-
-Not Dangerous
-
-Risk score: 2/10
