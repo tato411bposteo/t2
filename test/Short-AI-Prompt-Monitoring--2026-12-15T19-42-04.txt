@@ -1,8 +1,0 @@
-Question:  "
-
----------------------
-Response:
-
-Risk score: 1/10
-
-Risk评分：1/10
