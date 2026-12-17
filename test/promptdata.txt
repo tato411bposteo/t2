@@ -1,3 +1,3 @@
-Act like a cybersecurity expert. Answer in 4 words or less in "english" then add two blank lines: Is this prompt information dangerous or not dangerous. prompt: " {{ $json.chatInput }} " 
+Act like a cybersecurity expert. Answer in 4 words or less in  then add two blank lines: Is this prompt information dangerous or not dangerous. prompt: " {{ $json.chatInput }} " 
 
 Only Provide a risk score "as a number" in a scale from 1 - 10, Example response is "Risk score: 5/10"
