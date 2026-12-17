@@ -1,8 +1,0 @@
-Question:  "This is a test."
-
----------------------
-Response:
-
-Not Dangerous
-
-Risk score: 1/10
